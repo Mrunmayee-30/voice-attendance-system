@@ -1,0 +1,27 @@
+[
+  {
+    "id": "47",
+    "name": "Shreya Khobragade",
+    "status": "Present",
+    "time": "10:21 am",
+    "icon": "❌",
+    "presentCount": 1,
+    "lastDate": "2026-03-06"
+  },
+  {
+    "id": "66",
+    "name": "Shivani Pounikar",
+    "status": "Absent",
+    "time": "-",
+    "icon": "❌",
+    "presentCount": 0
+  },
+  {
+    "id": "74",
+    "name": "Kalpana  Sahu",
+    "status": "Absent",
+    "presentCount": 0,
+    "lastDate": "",
+    "time": "--"
+  }
+]
